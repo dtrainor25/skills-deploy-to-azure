@@ -40,3 +40,9 @@ Thumbs.db
 #########
 node_modules/
 public/*.js
+client/dist/
+
+# Maintenance tracker DB (auto-generated, not committed)
+server/maintenance.db
+server/maintenance.db-shm
+server/maintenance.db-wal
